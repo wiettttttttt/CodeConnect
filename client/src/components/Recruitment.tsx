@@ -114,15 +114,34 @@ export function Recruitment() {
             <div>
               <h3 className="text-2xl font-semibold text-foreground mb-6">Requirements</h3>
               <div className="space-y-4">
-                {requirements.map((req, index) => (
-                  <div key={index} className="flex items-start space-x-3" data-testid={`requirement-${index}`}>
-                    <req.icon className="text-primary mt-1" size={20} />
-                    <div>
-                      <div className="font-medium text-foreground">{req.title}</div>
-                      <div className="text-muted-foreground">{req.desc}</div>
-                    </div>
+                <div className="flex items-start space-x-3" data-testid="requirement-0">
+                  <CheckCircle className="text-primary mt-1" size={20} />
+                  <div>
+                    <div className="font-medium text-foreground">TruckersMP Account</div>
+                    <div className="text-muted-foreground">Valid account with clean record - <a href="https://truckersmp.com/register" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline" data-testid="link-tmp-register">Register here</a></div>
                   </div>
-                ))}
+                </div>
+                <div className="flex items-start space-x-3" data-testid="requirement-1">
+                  <CheckCircle className="text-primary mt-1" size={20} />
+                  <div>
+                    <div className="font-medium text-foreground">Discord Required</div>
+                    <div className="text-muted-foreground">For communication and coordination - <a href="https://discord.gg/truckersmp" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline" data-testid="link-discord-join">Join our Discord</a></div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3" data-testid="requirement-2">
+                  <CheckCircle className="text-primary mt-1" size={20} />
+                  <div>
+                    <div className="font-medium text-foreground">Minimum Age: 16</div>
+                    <div className="text-muted-foreground">Maturity and professionalism required</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3" data-testid="requirement-3">
+                  <CheckCircle className="text-primary mt-1" size={20} />
+                  <div>
+                    <div className="font-medium text-foreground">Active Participation</div>
+                    <div className="text-muted-foreground">Regular convoy attendance expected - <a href="#events" className="text-primary hover:underline" data-testid="link-events-req">View upcoming events</a></div>
+                  </div>
+                </div>
               </div>
             </div>
             
@@ -245,6 +264,16 @@ export function Recruitment() {
                     <span className="font-medium">Application Form is Live & Working!</span>
                   </div>
                   <p className="text-green-300/80 text-sm mt-1">Fill out all fields and submit - we review applications quickly.</p>
+                </div>
+                
+                <div className="bg-blue-900/20 border border-blue-600/30 rounded-lg p-4 mb-4">
+                  <h4 className="text-blue-300 font-semibold mb-2">🔗 Helpful Links</h4>
+                  <div className="grid grid-cols-1 gap-2 text-sm">
+                    <a href="https://truckersmp.com/register" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline" data-testid="link-register-tmp">📍 Create TruckersMP Account</a>
+                    <a href="https://discord.gg/truckersmp" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline" data-testid="link-join-discord">💬 Join Highway Kings Discord</a>
+                    <a href="https://docs.google.com/document/d/handbook" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline" data-testid="link-handbook">📖 Read Driver Handbook</a>
+                    <a href="#contact" className="text-blue-400 hover:underline" data-testid="link-get-help">💬 Questions? Contact Us</a>
+                  </div>
                 </div>
                 
                 <Button
