@@ -37,6 +37,24 @@ export function Navigation() {
             <button onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-about">
               About
             </button>
+            {!isAuthenticated && (
+              <button 
+                onClick={() => window.location.href = '/api/login'} 
+                className="text-primary hover:text-primary/80 transition-colors font-medium animate-pulse" 
+                data-testid="link-apply"
+              >
+                🚛 Login to Apply
+              </button>
+            )}
+            {isAuthenticated && (
+              <button 
+                onClick={() => document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' })} 
+                className="text-primary hover:text-primary/80 transition-colors font-medium animate-pulse" 
+                data-testid="link-apply-authenticated"
+              >
+                🚛 APPLY NOW
+              </button>
+            )}
             <button onClick={() => document.getElementById('jobs')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-jobs">
               Jobs
             </button>

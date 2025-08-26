@@ -10,6 +10,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { CheckCircle, Users, Calendar, Trophy, Palette, Send } from "lucide-react";
+import { useAuth } from "@/hooks/useAuth";
 
 interface ApplicationForm {
   firstName: string;
@@ -23,6 +24,7 @@ interface ApplicationForm {
 
 export function Recruitment() {
   const { toast } = useToast();
+  const { isAuthenticated } = useAuth();
   const [formData, setFormData] = useState<ApplicationForm>({
     firstName: "",
     lastName: "",
@@ -109,6 +111,21 @@ export function Recruitment() {
           </div>
         </div>
         
+        {!isAuthenticated ? (
+          <div className="text-center bg-blue-900/20 border border-blue-600/30 rounded-lg p-8 max-w-2xl mx-auto">
+            <h3 className="text-2xl font-bold text-blue-300 mb-4">🔐 Login Required to Apply</h3>
+            <p className="text-blue-200 mb-6">
+              To submit your application to Highway Kings VTC, please log in with your account first. This ensures your application is properly tracked and processed.
+            </p>
+            <Button
+              onClick={() => window.location.href = '/api/login'}
+              className="button-gradient text-primary-foreground hover:opacity-90 py-3 px-6 text-lg font-semibold shadow-gradient border-0"
+              data-testid="button-login-to-apply"
+            >
+              🚛 Login to Start Application
+            </Button>
+          </div>
+        ) : (
         <div className="grid lg:grid-cols-2 gap-12">
           <div className="space-y-8">
             <div>
@@ -289,6 +306,7 @@ export function Recruitment() {
             </CardContent>
           </Card>
         </div>
+        )}
       </div>
     </section>
   );

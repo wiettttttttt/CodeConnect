@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { UserPlus, Info } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
+import { useAuth } from "@/hooks/useAuth";
 
 interface CompanyStats {
   totalDrivers: number;
@@ -11,6 +12,7 @@ interface CompanyStats {
 }
 
 export function Hero() {
+  const { isAuthenticated } = useAuth();
   const { data: stats, isLoading } = useQuery<CompanyStats>({
     queryKey: ["/api/stats"],
   });
@@ -46,10 +48,16 @@ export function Hero() {
                 size="lg"
                 className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0 animate-pulse"
                 data-testid="button-apply"
-                onClick={() => document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() => {
+                  if (isAuthenticated) {
+                    document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' });
+                  } else {
+                    window.location.href = '/api/login';
+                  }
+                }}
               >
                 <UserPlus className="mr-2" size={20} />
-                Apply Now - JOIN US!
+                {isAuthenticated ? 'Apply Now - JOIN US!' : 'Login to Apply'}
               </Button>
               <Button 
                 variant="outline" 
