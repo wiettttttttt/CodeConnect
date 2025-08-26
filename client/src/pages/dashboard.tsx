@@ -346,6 +346,7 @@ export default function Dashboard() {
                   <Button 
                     className="w-full justify-start button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                     data-testid="button-browse-jobs"
+                    onClick={() => window.location.href = '/#jobs'}
                   >
                     <Truck className="mr-2" size={16} />
                     Browse Jobs
@@ -354,6 +355,7 @@ export default function Dashboard() {
                     variant="outline" 
                     className="w-full justify-start"
                     data-testid="button-view-events"
+                    onClick={() => window.location.href = '/#events'}
                   >
                     <Calendar className="mr-2" size={16} />
                     View Events

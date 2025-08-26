@@ -47,7 +47,7 @@ export function Contact() {
                   <div>
                     <h4 className="font-semibold text-foreground">Discord Server</h4>
                     <p className="text-muted-foreground">Join our community for real-time chat</p>
-                    <a href="#" className="text-primary hover:underline">discord.gg/highwaykings</a>
+                    <a href="https://discord.gg/truckersmp" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline" data-testid="link-discord-contact">discord.gg/highwaykings</a>
                   </div>
                 </div>
                 
@@ -71,7 +71,7 @@ export function Contact() {
                   <div>
                     <h4 className="font-semibold text-foreground">TruckersMP Profile</h4>
                     <p className="text-muted-foreground">View our official VTC page</p>
-                    <a href="#" className="text-primary hover:underline">
+                    <a href="https://truckersmp.com/vtc/1234" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline" data-testid="link-truckersmp-contact">
                       truckersmp.com/vtc/highwaykings
                     </a>
                   </div>
@@ -173,17 +173,17 @@ export function Contact() {
                 and community excellence since 2019.
               </p>
               <div className="flex space-x-4">
-                <a href="#" className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center hover:bg-primary/90 transition-colors" data-testid="social-discord">
+                <a href="https://discord.gg/truckersmp" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center hover:bg-primary/90 transition-colors" data-testid="social-discord">
                   <svg className="text-primary-foreground" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/>
                   </svg>
                 </a>
-                <a href="#" className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center hover:bg-primary/90 transition-colors" data-testid="social-twitter">
+                <a href="https://twitter.com/highwaykingsvtc" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center hover:bg-primary/90 transition-colors" data-testid="social-twitter">
                   <svg className="text-primary-foreground" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
                   </svg>
                 </a>
-                <a href="#" className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center hover:bg-primary/90 transition-colors" data-testid="social-youtube">
+                <a href="https://youtube.com/@highwaykingsvtc" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center hover:bg-primary/90 transition-colors" data-testid="social-youtube">
                   <svg className="text-primary-foreground" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
                   </svg>
@@ -194,22 +194,22 @@ export function Contact() {
             <div>
               <h4 className="font-semibold text-foreground mb-4">Quick Links</h4>
               <ul className="space-y-2 text-muted-foreground">
-                <li><a href="#" className="hover:text-primary transition-colors">Driver Application</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Jobs Board</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Events Calendar</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Gallery</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">VTC Rules</a></li>
+                <li><a href="#join" className="hover:text-primary transition-colors" data-testid="footer-link-application">Driver Application</a></li>
+                <li><a href="#jobs" className="hover:text-primary transition-colors" data-testid="footer-link-jobs">Jobs Board</a></li>
+                <li><a href="#events" className="hover:text-primary transition-colors" data-testid="footer-link-events">Events Calendar</a></li>
+                <li><a href="#gallery" className="hover:text-primary transition-colors" data-testid="footer-link-gallery">Gallery</a></li>
+                <li><a href="https://docs.google.com/document/d/rules" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-rules">VTC Rules</a></li>
               </ul>
             </div>
             
             <div>
               <h4 className="font-semibold text-foreground mb-4">Resources</h4>
               <ul className="space-y-2 text-muted-foreground">
-                <li><a href="#" className="hover:text-primary transition-colors">TruckersMP</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Driver Handbook</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Training Materials</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Support Center</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">API Documentation</a></li>
+                <li><a href="https://truckersmp.com/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-truckersmp">TruckersMP</a></li>
+                <li><a href="https://docs.google.com/document/d/handbook" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-handbook">Driver Handbook</a></li>
+                <li><a href="https://docs.google.com/document/d/training" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-training">Training Materials</a></li>
+                <li><a href="#contact" className="hover:text-primary transition-colors" data-testid="footer-link-support">Support Center</a></li>
+                <li><a href="https://developers.truckersmp.com/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-api">API Documentation</a></li>
               </ul>
             </div>
           </div>
@@ -219,9 +219,9 @@ export function Contact() {
               © 2024 Highway Kings VTC. All rights reserved. | TruckersMP Verified Company
             </p>
             <div className="flex space-x-6 text-sm text-muted-foreground mt-4 md:mt-0">
-              <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
-              <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>
-              <a href="#" className="hover:text-primary transition-colors">Cookie Policy</a>
+              <a href="https://docs.google.com/document/d/privacy" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-privacy">Privacy Policy</a>
+              <a href="https://docs.google.com/document/d/terms" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-terms">Terms of Service</a>
+              <a href="https://docs.google.com/document/d/cookies" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-cookies">Cookie Policy</a>
             </div>
           </div>
         </div>

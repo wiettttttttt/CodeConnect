@@ -46,6 +46,7 @@ export function Hero() {
                 size="lg"
                 className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                 data-testid="button-apply"
+                onClick={() => document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 <UserPlus className="mr-2" size={20} />
                 Apply Now
@@ -54,6 +55,7 @@ export function Hero() {
                 variant="outline" 
                 size="lg"
                 data-testid="button-learn-more"
+                onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 <Info className="mr-2" size={20} />
                 Learn More

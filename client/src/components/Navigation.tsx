@@ -34,6 +34,25 @@ export function Navigation() {
                 Home
               </span>
             </Link>
+            {!isAuthenticated && (
+              <>
+                <a href="#about" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-about">
+                  About
+                </a>
+                <a href="#jobs" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-jobs">
+                  Jobs
+                </a>
+                <a href="#events" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-events">
+                  Events
+                </a>
+                <a href="#gallery" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-gallery">
+                  Gallery
+                </a>
+                <a href="#contact" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-contact">
+                  Contact
+                </a>
+              </>
+            )}
             {isAuthenticated && (
               <Link href="/dashboard" data-testid="link-dashboard">
                 <span className={`transition-colors font-medium ${
@@ -90,6 +109,25 @@ export function Navigation() {
               <Link href="/" data-testid="mobile-link-home">
                 <span className="block py-2 text-foreground">Home</span>
               </Link>
+              {!isAuthenticated && (
+                <>
+                  <a href="#about" className="block py-2 text-foreground" data-testid="mobile-link-about" onClick={() => setMobileMenuOpen(false)}>
+                    About
+                  </a>
+                  <a href="#jobs" className="block py-2 text-foreground" data-testid="mobile-link-jobs" onClick={() => setMobileMenuOpen(false)}>
+                    Jobs
+                  </a>
+                  <a href="#events" className="block py-2 text-foreground" data-testid="mobile-link-events" onClick={() => setMobileMenuOpen(false)}>
+                    Events
+                  </a>
+                  <a href="#gallery" className="block py-2 text-foreground" data-testid="mobile-link-gallery" onClick={() => setMobileMenuOpen(false)}>
+                    Gallery
+                  </a>
+                  <a href="#contact" className="block py-2 text-foreground" data-testid="mobile-link-contact" onClick={() => setMobileMenuOpen(false)}>
+                    Contact
+                  </a>
+                </>
+              )}
               {isAuthenticated && (
                 <Link href="/dashboard" data-testid="mobile-link-dashboard">
                   <span className="block py-2 text-foreground">Dashboard</span>
