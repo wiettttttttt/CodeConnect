@@ -77,7 +77,7 @@ export function Events() {
   };
 
   return (
-    <section id="events" className="py-20 bg-muted">
+    <section id="events" className="py-20 bg-gradient-to-br from-muted via-background to-muted">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-foreground mb-4">Events & Convoys</h2>
@@ -86,7 +86,7 @@ export function Events() {
         
         <div className="grid lg:grid-cols-3 gap-8">
           <div className="lg:col-span-2">
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-6">
                   <h3 className="text-xl font-semibold text-foreground">Upcoming Events</h3>
@@ -173,7 +173,7 @@ export function Events() {
                               <Button
                                 onClick={() => joinEventMutation.mutate(event.id)}
                                 disabled={joinEventMutation.isPending}
-                                className="bg-primary text-primary-foreground hover:bg-primary/90"
+                                className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                                 data-testid={`button-join-${event.id}`}
                               >
                                 {joinEventMutation.isPending ? "Joining..." : "Join Event"}
@@ -190,7 +190,7 @@ export function Events() {
           </div>
           
           <div className="space-y-6">
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-xl font-semibold text-foreground mb-4">Event Calendar</h3>
                 <div className="space-y-3">
@@ -223,14 +223,14 @@ export function Events() {
                   </div>
                 </div>
                 
-                <Button className="w-full mt-4 bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-export-calendar">
+                <Button className="w-full mt-4 button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0" data-testid="button-export-calendar">
                   <Download className="mr-2" size={16} />
                   Export Calendar
                 </Button>
               </CardContent>
             </Card>
             
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-xl font-semibold text-foreground mb-4">Discord Events</h3>
                 <p className="text-muted-foreground text-sm mb-4">

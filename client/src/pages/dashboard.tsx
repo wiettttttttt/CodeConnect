@@ -108,12 +108,12 @@ export default function Dashboard() {
   const upcomingEvents = events?.slice(0, 3) || [];
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen hero-gradient">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-foreground mb-2">
-            Welcome back, {user?.firstName || "Driver"}!
+            Welcome back, {(user as any)?.firstName || (user as any)?.email?.split('@')[0] || "Driver"}!
           </h1>
           <p className="text-muted-foreground">
             Here's your Highway Kings VTC dashboard overview
@@ -122,7 +122,7 @@ export default function Dashboard() {
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-          <Card className="bg-card border border-border" data-testid="stat-deliveries">
+          <Card className="card-gradient border border-border shadow-gradient" data-testid="stat-deliveries">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -135,14 +135,14 @@ export default function Dashboard() {
                     )}
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 primary-gradient rounded-lg flex items-center justify-center shadow-gradient opacity-80">
                   <Truck className="text-primary" size={24} />
                 </div>
               </div>
             </CardContent>
           </Card>
 
-          <Card className="bg-card border border-border" data-testid="stat-earnings">
+          <Card className="card-gradient border border-border shadow-gradient" data-testid="stat-earnings">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -155,14 +155,14 @@ export default function Dashboard() {
                     )}
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 secondary-gradient rounded-lg flex items-center justify-center shadow-gradient opacity-80">
                   <Euro className="text-secondary" size={24} />
                 </div>
               </div>
             </CardContent>
           </Card>
 
-          <Card className="bg-card border border-border" data-testid="stat-ontime">
+          <Card className="card-gradient border border-border shadow-gradient" data-testid="stat-ontime">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -175,7 +175,7 @@ export default function Dashboard() {
                     )}
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 accent-gradient rounded-lg flex items-center justify-center shadow-gradient opacity-80">
                   <Star className="text-accent" size={24} />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Dashboard() {
         <div className="grid lg:grid-cols-3 gap-8">
           {/* Active Jobs */}
           <div className="lg:col-span-2">
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-6">
                   <h2 className="text-xl font-semibold text-foreground">Active Jobs</h2>
@@ -281,7 +281,7 @@ export default function Dashboard() {
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Performance Metrics */}
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold text-foreground mb-4">Performance</h3>
                 <div className="space-y-4">
@@ -306,7 +306,7 @@ export default function Dashboard() {
             </Card>
 
             {/* Upcoming Events */}
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold text-foreground mb-4">Upcoming Events</h3>
                 {upcomingEvents.length === 0 ? (
@@ -339,12 +339,12 @@ export default function Dashboard() {
             </Card>
 
             {/* Quick Actions */}
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-lg font-semibold text-foreground mb-4">Quick Actions</h3>
                 <div className="space-y-3">
                   <Button 
-                    className="w-full justify-start bg-primary text-primary-foreground hover:bg-primary/90"
+                    className="w-full justify-start button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                     data-testid="button-browse-jobs"
                   >
                     <Truck className="mr-2" size={16} />

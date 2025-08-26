@@ -34,11 +34,11 @@ export function Stats() {
   if (!stats) return null;
 
   return (
-    <section className="py-16 bg-muted">
+    <section className="py-16 bg-gradient-to-br from-muted via-background to-muted">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           <div className="text-center" data-testid="stat-members">
-            <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 primary-gradient rounded-full flex items-center justify-center mx-auto mb-4 shadow-gradient">
               <Users className="text-primary-foreground" size={24} />
             </div>
             <div className="text-3xl font-bold text-foreground">{stats.totalDrivers}</div>
@@ -46,7 +46,7 @@ export function Stats() {
           </div>
           
           <div className="text-center" data-testid="stat-total-deliveries">
-            <div className="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 secondary-gradient rounded-full flex items-center justify-center mx-auto mb-4 shadow-gradient">
               <Truck className="text-secondary-foreground" size={24} />
             </div>
             <div className="text-3xl font-bold text-foreground">{stats.totalDeliveries.toLocaleString()}</div>
@@ -54,7 +54,7 @@ export function Stats() {
           </div>
           
           <div className="text-center" data-testid="stat-distance">
-            <div className="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 accent-gradient rounded-full flex items-center justify-center mx-auto mb-4 shadow-gradient">
               <MapPin className="text-accent-foreground" size={24} />
             </div>
             <div className="text-3xl font-bold text-foreground">{(stats.totalDistance / 1000000).toFixed(1)}M</div>
@@ -62,7 +62,7 @@ export function Stats() {
           </div>
           
           <div className="text-center" data-testid="stat-convoys">
-            <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 primary-gradient rounded-full flex items-center justify-center mx-auto mb-4 shadow-gradient">
               <Calendar className="text-primary-foreground" size={24} />
             </div>
             <div className="text-3xl font-bold text-foreground">{stats.totalEvents}</div>

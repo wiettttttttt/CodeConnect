@@ -96,7 +96,7 @@ export function JobsBoard() {
         
         <div className="grid lg:grid-cols-3 gap-8">
           <div className="lg:col-span-2">
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-6">
                   <h3 className="text-xl font-semibold text-foreground">Available Jobs</h3>
@@ -162,7 +162,7 @@ export function JobsBoard() {
                               <Button
                                 onClick={() => assignJobMutation.mutate(job.id)}
                                 disabled={assignJobMutation.isPending}
-                                className="bg-primary text-primary-foreground hover:bg-primary/90"
+                                className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                                 size="sm"
                                 data-testid={`button-accept-${job.id}`}
                               >
@@ -180,7 +180,7 @@ export function JobsBoard() {
           </div>
           
           <div className="space-y-6">
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-xl font-semibold text-foreground mb-4">Top Drivers</h3>
                 <div className="space-y-4">
@@ -210,7 +210,7 @@ export function JobsBoard() {
               </CardContent>
             </Card>
             
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h3 className="text-xl font-semibold text-foreground mb-4">Quick Stats</h3>
                 <div className="space-y-4">

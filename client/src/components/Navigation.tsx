@@ -10,12 +10,12 @@ export function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-border bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/60">
+    <nav className="sticky top-0 z-50 w-full border-b border-border nav-gradient backdrop-blur supports-[backdrop-filter]:nav-gradient">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center space-x-4">
             <Link href="/" className="flex items-center space-x-3" data-testid="link-logo">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+              <div className="w-10 h-10 primary-gradient rounded-lg flex items-center justify-center shadow-gradient">
                 <Truck className="text-primary-foreground" size={20} />
               </div>
               <div>
@@ -49,7 +49,7 @@ export function Navigation() {
             {isAuthenticated ? (
               <div className="flex items-center space-x-3">
                 <span className="hidden sm:block text-sm text-foreground">
-                  Welcome, {user?.firstName || "Driver"}
+                  Welcome, {(user as any)?.firstName || (user as any)?.email?.split('@')[0] || "Driver"}
                 </span>
                 <Button
                   onClick={() => window.location.href = "/api/logout"}
@@ -63,7 +63,7 @@ export function Navigation() {
               <div className="flex items-center space-x-3">
                 <Button
                   onClick={() => window.location.href = "/api/login"}
-                  className="bg-primary text-primary-foreground hover:bg-primary/90"
+                  className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                   data-testid="button-login"
                 >
                   Driver Login

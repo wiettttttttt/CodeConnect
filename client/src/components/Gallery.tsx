@@ -182,7 +182,7 @@ export function Gallery() {
               <DialogTrigger asChild>
                 <Button
                   size="lg"
-                  className="bg-primary text-primary-foreground hover:bg-primary/90"
+                  className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                   data-testid="button-upload-dialog"
                 >
                   <Upload className="mr-2" size={20} />
@@ -235,7 +235,7 @@ export function Gallery() {
                   <Button
                     type="submit"
                     disabled={uploadMutation.isPending}
-                    className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
+                    className="w-full button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
                     data-testid="button-upload-submit"
                   >
                     {uploadMutation.isPending ? "Uploading..." : "Upload Image"}
@@ -247,7 +247,7 @@ export function Gallery() {
             <Button
               size="lg"
               onClick={() => window.location.href = "/api/login"}
-              className="bg-primary text-primary-foreground hover:bg-primary/90"
+              className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
               data-testid="button-login-to-upload"
             >
               <Upload className="mr-2" size={20} />

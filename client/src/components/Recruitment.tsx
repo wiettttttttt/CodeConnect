@@ -96,7 +96,7 @@ export function Recruitment() {
   ];
 
   return (
-    <section id="join" className="py-20 bg-muted">
+    <section id="join" className="py-20 bg-gradient-to-br from-muted via-background to-muted">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-foreground mb-4">Join Highway Kings VTC</h2>
@@ -126,7 +126,7 @@ export function Recruitment() {
               <h3 className="text-2xl font-semibold text-foreground mb-6">Benefits</h3>
               <div className="grid grid-cols-2 gap-4">
                 {benefits.map((benefit, index) => (
-                  <Card key={index} className="p-4 bg-card border border-border" data-testid={`benefit-${index}`}>
+                  <Card key={index} className="p-4 card-gradient border border-border shadow-gradient" data-testid={`benefit-${index}`}>
                     <CardContent className="p-0">
                       <benefit.icon className="text-primary mb-2" size={20} />
                       <div className="font-medium text-foreground">{benefit.title}</div>
@@ -137,7 +137,7 @@ export function Recruitment() {
             </div>
           </div>
           
-          <Card className="bg-card border border-border">
+          <Card className="card-gradient border border-border shadow-gradient">
             <CardContent className="p-8">
               <h3 className="text-2xl font-semibold text-foreground mb-6">Application Form</h3>
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -237,7 +237,7 @@ export function Recruitment() {
                 
                 <Button
                   type="submit"
-                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 py-4 text-lg font-semibold"
+                  className="w-full button-gradient text-primary-foreground hover:opacity-90 py-4 text-lg font-semibold shadow-gradient border-0"
                   disabled={applicationMutation.isPending}
                   data-testid="button-submit"
                 >

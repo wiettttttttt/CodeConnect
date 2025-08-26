@@ -28,14 +28,14 @@ export function About() {
             </div>
             
             <div className="mt-8 grid grid-cols-2 gap-6">
-              <Card className="p-4 bg-card border border-border">
+              <Card className="p-4 card-gradient border border-border shadow-gradient">
                 <CardContent className="p-0">
                   <Award className="text-primary mb-3" size={24} />
                   <h4 className="font-semibold text-foreground mb-2">TruckersMP Verified</h4>
                   <p className="text-sm text-muted-foreground">Official verification status with red name and checkmark</p>
                 </CardContent>
               </Card>
-              <Card className="p-4 bg-card border border-border">
+              <Card className="p-4 card-gradient border border-border shadow-gradient">
                 <CardContent className="p-0">
                   <Shield className="text-secondary mb-3" size={24} />
                   <h4 className="font-semibold text-foreground mb-2">Professional Standards</h4>
@@ -52,7 +52,7 @@ export function About() {
               className="rounded-xl shadow-lg w-full h-auto" 
             />
             
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-6">
                 <h4 className="font-semibold text-foreground mb-4">Leadership Team</h4>
                 <div className="space-y-4">

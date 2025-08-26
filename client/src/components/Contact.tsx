@@ -27,7 +27,7 @@ export function Contact() {
 
   return (
     <>
-      <section id="contact" className="py-20 bg-muted">
+      <section id="contact" className="py-20 bg-gradient-to-br from-muted via-background to-muted">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
@@ -79,7 +79,7 @@ export function Contact() {
               </div>
             </div>
             
-            <Card className="bg-card border border-border">
+            <Card className="card-gradient border border-border shadow-gradient">
               <CardContent className="p-8">
                 <h3 className="text-2xl font-semibold text-foreground mb-6">Quick Message</h3>
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -142,7 +142,7 @@ export function Contact() {
                   
                   <Button
                     type="submit"
-                    className="w-full bg-primary text-primary-foreground hover:bg-primary/90 py-4 font-semibold"
+                    className="w-full button-gradient text-primary-foreground hover:opacity-90 py-4 font-semibold shadow-gradient border-0"
                     data-testid="button-send-message"
                   >
                     <Send className="mr-2" size={20} />
@@ -155,12 +155,12 @@ export function Contact() {
         </div>
       </section>
 
-      <footer className="bg-card border-t border-border py-12">
+      <footer className="card-gradient border-t border-border py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8">
             <div className="col-span-2">
               <div className="flex items-center space-x-3 mb-4">
-                <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                <div className="w-10 h-10 primary-gradient rounded-lg flex items-center justify-center shadow-gradient">
                   <Truck className="text-primary-foreground" size={20} />
                 </div>
                 <div>
