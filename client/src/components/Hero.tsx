@@ -49,8 +49,15 @@ export function Hero() {
                 className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0 animate-pulse"
                 data-testid="button-apply"
                 onClick={() => {
+                  console.log('Apply button clicked, isAuthenticated:', isAuthenticated);
+                  const joinElement = document.getElementById('join');
+                  console.log('Join element found:', joinElement);
                   if (isAuthenticated) {
-                    document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' });
+                    if (joinElement) {
+                      joinElement.scrollIntoView({ behavior: 'smooth' });
+                    } else {
+                      console.error('Join element not found!');
+                    }
                   } else {
                     window.location.href = '/api/login';
                   }
