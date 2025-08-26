@@ -194,10 +194,10 @@ export function Contact() {
             <div>
               <h4 className="font-semibold text-foreground mb-4">Quick Links</h4>
               <ul className="space-y-2 text-muted-foreground">
-                <li><a href="#join" className="hover:text-primary transition-colors" data-testid="footer-link-application">Driver Application</a></li>
-                <li><a href="#jobs" className="hover:text-primary transition-colors" data-testid="footer-link-jobs">Jobs Board</a></li>
-                <li><a href="#events" className="hover:text-primary transition-colors" data-testid="footer-link-events">Events Calendar</a></li>
-                <li><a href="#gallery" className="hover:text-primary transition-colors" data-testid="footer-link-gallery">Gallery</a></li>
+                <li><button onClick={() => document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors text-left" data-testid="footer-link-application">Driver Application</button></li>
+                <li><button onClick={() => document.getElementById('jobs')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors text-left" data-testid="footer-link-jobs">Jobs Board</button></li>
+                <li><button onClick={() => document.getElementById('events')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors text-left" data-testid="footer-link-events">Events Calendar</button></li>
+                <li><button onClick={() => document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors text-left" data-testid="footer-link-gallery">Gallery</button></li>
                 <li><a href="https://docs.google.com/document/d/rules" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-rules">VTC Rules</a></li>
               </ul>
             </div>
@@ -208,7 +208,7 @@ export function Contact() {
                 <li><a href="https://truckersmp.com/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-truckersmp">TruckersMP</a></li>
                 <li><a href="https://docs.google.com/document/d/handbook" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-handbook">Driver Handbook</a></li>
                 <li><a href="https://docs.google.com/document/d/training" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-training">Training Materials</a></li>
-                <li><a href="#contact" className="hover:text-primary transition-colors" data-testid="footer-link-support">Support Center</a></li>
+                <li><button onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors text-left" data-testid="footer-link-support">Support Center</button></li>
                 <li><a href="https://developers.truckersmp.com/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" data-testid="footer-link-api">API Documentation</a></li>
               </ul>
             </div>

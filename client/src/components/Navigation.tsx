@@ -36,21 +36,21 @@ export function Navigation() {
             </Link>
             {!isAuthenticated && (
               <>
-                <a href="#about" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-about">
+                <button onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-about">
                   About
-                </a>
-                <a href="#jobs" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-jobs">
+                </button>
+                <button onClick={() => document.getElementById('jobs')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-jobs">
                   Jobs
-                </a>
-                <a href="#events" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-events">
+                </button>
+                <button onClick={() => document.getElementById('events')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-events">
                   Events
-                </a>
-                <a href="#gallery" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-gallery">
+                </button>
+                <button onClick={() => document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-gallery">
                   Gallery
-                </a>
-                <a href="#contact" className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-contact">
+                </button>
+                <button onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })} className="text-muted-foreground hover:text-accent transition-colors font-medium" data-testid="link-contact">
                   Contact
-                </a>
+                </button>
               </>
             )}
             {isAuthenticated && (
@@ -111,21 +111,21 @@ export function Navigation() {
               </Link>
               {!isAuthenticated && (
                 <>
-                  <a href="#about" className="block py-2 text-foreground" data-testid="mobile-link-about" onClick={() => setMobileMenuOpen(false)}>
+                  <button onClick={() => { document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="block py-2 text-foreground" data-testid="mobile-link-about">
                     About
-                  </a>
-                  <a href="#jobs" className="block py-2 text-foreground" data-testid="mobile-link-jobs" onClick={() => setMobileMenuOpen(false)}>
+                  </button>
+                  <button onClick={() => { document.getElementById('jobs')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="block py-2 text-foreground" data-testid="mobile-link-jobs">
                     Jobs
-                  </a>
-                  <a href="#events" className="block py-2 text-foreground" data-testid="mobile-link-events" onClick={() => setMobileMenuOpen(false)}>
+                  </button>
+                  <button onClick={() => { document.getElementById('events')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="block py-2 text-foreground" data-testid="mobile-link-events">
                     Events
-                  </a>
-                  <a href="#gallery" className="block py-2 text-foreground" data-testid="mobile-link-gallery" onClick={() => setMobileMenuOpen(false)}>
+                  </button>
+                  <button onClick={() => { document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="block py-2 text-foreground" data-testid="mobile-link-gallery">
                     Gallery
-                  </a>
-                  <a href="#contact" className="block py-2 text-foreground" data-testid="mobile-link-contact" onClick={() => setMobileMenuOpen(false)}>
+                  </button>
+                  <button onClick={() => { document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="block py-2 text-foreground" data-testid="mobile-link-contact">
                     Contact
-                  </a>
+                  </button>
                 </>
               )}
               {isAuthenticated && (
