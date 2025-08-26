@@ -1,0 +1,104 @@
+import { Link, useLocation } from "wouter";
+import { useAuth } from "@/hooks/useAuth";
+import { Button } from "@/components/ui/button";
+import { Truck, Menu } from "lucide-react";
+import { useState } from "react";
+
+export function Navigation() {
+  const [location] = useLocation();
+  const { user, isAuthenticated } = useAuth();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  return (
+    <nav className="sticky top-0 z-50 w-full border-b border-border bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/60">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center h-16">
+          <div className="flex items-center space-x-4">
+            <Link href="/" className="flex items-center space-x-3" data-testid="link-logo">
+              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                <Truck className="text-primary-foreground" size={20} />
+              </div>
+              <div>
+                <h1 className="text-xl font-bold text-foreground">Highway Kings VTC</h1>
+                <p className="text-xs text-muted-foreground">Delivering Excellence</p>
+              </div>
+            </Link>
+          </div>
+          
+          {/* Desktop Menu */}
+          <div className="hidden md:flex items-center space-x-6">
+            <Link href="/" data-testid="link-home">
+              <span className={`transition-colors font-medium ${
+                location === "/" ? "text-foreground" : "text-muted-foreground hover:text-accent"
+              }`}>
+                Home
+              </span>
+            </Link>
+            {isAuthenticated && (
+              <Link href="/dashboard" data-testid="link-dashboard">
+                <span className={`transition-colors font-medium ${
+                  location === "/dashboard" ? "text-foreground" : "text-muted-foreground hover:text-accent"
+                }`}>
+                  Dashboard
+                </span>
+              </Link>
+            )}
+          </div>
+          
+          <div className="flex items-center space-x-3">
+            {isAuthenticated ? (
+              <div className="flex items-center space-x-3">
+                <span className="hidden sm:block text-sm text-foreground">
+                  Welcome, {user?.firstName || "Driver"}
+                </span>
+                <Button
+                  onClick={() => window.location.href = "/api/logout"}
+                  variant="outline"
+                  data-testid="button-logout"
+                >
+                  Logout
+                </Button>
+              </div>
+            ) : (
+              <div className="flex items-center space-x-3">
+                <Button
+                  onClick={() => window.location.href = "/api/login"}
+                  className="bg-primary text-primary-foreground hover:bg-primary/90"
+                  data-testid="button-login"
+                >
+                  Driver Login
+                </Button>
+              </div>
+            )}
+            
+            <Button
+              variant="ghost"
+              size="icon"
+              className="md:hidden"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              data-testid="button-mobile-menu"
+            >
+              <Menu size={20} />
+            </Button>
+          </div>
+        </div>
+        
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <div className="md:hidden py-4 border-t border-border">
+            <div className="flex flex-col space-y-3">
+              <Link href="/" data-testid="mobile-link-home">
+                <span className="block py-2 text-foreground">Home</span>
+              </Link>
+              {isAuthenticated && (
+                <Link href="/dashboard" data-testid="mobile-link-dashboard">
+                  <span className="block py-2 text-foreground">Dashboard</span>
+                </Link>
+              )}
+            </div>
+          </div>
+        )}
+      </div>
+    </nav>
+  );
+}
