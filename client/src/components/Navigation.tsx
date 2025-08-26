@@ -49,14 +49,15 @@ export function Navigation() {
             {isAuthenticated && (
               <button 
                 onClick={() => {
-                  console.log('Nav Apply button clicked');
-                  const joinElement = document.getElementById('join');
-                  console.log('Join element found:', joinElement);
-                  if (joinElement) {
-                    joinElement.scrollIntoView({ behavior: 'smooth' });
-                  } else {
-                    console.error('Join element not found!');
-                  }
+                  setTimeout(() => {
+                    const joinElement = document.getElementById('join');
+                    if (joinElement) {
+                      joinElement.scrollIntoView({ behavior: 'smooth' });
+                    } else {
+                      // Fallback to scrolling to the bottom where the form should be
+                      window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+                    }
+                  }, 100);
                 }} 
                 className="text-primary hover:text-primary/80 transition-colors font-medium animate-pulse" 
                 data-testid="link-apply-authenticated"

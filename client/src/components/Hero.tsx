@@ -49,15 +49,16 @@ export function Hero() {
                 className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0 animate-pulse"
                 data-testid="button-apply"
                 onClick={() => {
-                  console.log('Apply button clicked, isAuthenticated:', isAuthenticated);
-                  const joinElement = document.getElementById('join');
-                  console.log('Join element found:', joinElement);
                   if (isAuthenticated) {
-                    if (joinElement) {
-                      joinElement.scrollIntoView({ behavior: 'smooth' });
-                    } else {
-                      console.error('Join element not found!');
-                    }
+                    setTimeout(() => {
+                      const joinElement = document.getElementById('join');
+                      if (joinElement) {
+                        joinElement.scrollIntoView({ behavior: 'smooth' });
+                      } else {
+                        // Fallback to scrolling to the bottom of the page where the form should be
+                        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+                      }
+                    }, 100);
                   } else {
                     window.location.href = '/api/login';
                   }
