@@ -44,12 +44,12 @@ export function Hero() {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg"
-                className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0"
+                className="button-gradient text-primary-foreground hover:opacity-90 shadow-gradient border-0 animate-pulse"
                 data-testid="button-apply"
                 onClick={() => document.getElementById('join')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 <UserPlus className="mr-2" size={20} />
-                Apply Now
+                Apply Now - JOIN US!
               </Button>
               <Button 
                 variant="outline" 

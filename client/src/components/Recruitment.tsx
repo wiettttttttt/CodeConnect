@@ -99,10 +99,14 @@ export function Recruitment() {
     <section id="join" className="py-20 bg-gradient-to-br from-muted via-background to-muted">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-foreground mb-4">Join Highway Kings VTC</h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="text-4xl font-bold text-foreground mb-4">🚛 Join Highway Kings VTC Today!</h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-4">
             Ready to take your virtual trucking career to the next level? Apply now and become part of our professional family.
           </p>
+          <div className="inline-flex items-center px-4 py-2 bg-primary/10 border border-primary/20 rounded-lg">
+            <span className="text-primary font-semibold">✅ Applications Open</span>
+            <span className="ml-2 text-muted-foreground">• Fast Review Process</span>
+          </div>
         </div>
         
         <div className="grid lg:grid-cols-2 gap-12">
@@ -235,14 +239,22 @@ export function Recruitment() {
                   </Label>
                 </div>
                 
+                <div className="bg-green-900/20 border border-green-600/30 rounded-lg p-4 mb-4">
+                  <div className="flex items-center text-green-400">
+                    <span className="mr-2">✅</span>
+                    <span className="font-medium">Application Form is Live & Working!</span>
+                  </div>
+                  <p className="text-green-300/80 text-sm mt-1">Fill out all fields and submit - we review applications quickly.</p>
+                </div>
+                
                 <Button
                   type="submit"
-                  className="w-full button-gradient text-primary-foreground hover:opacity-90 py-4 text-lg font-semibold shadow-gradient border-0"
+                  className="w-full button-gradient text-primary-foreground hover:opacity-90 py-4 text-lg font-semibold shadow-gradient border-0 animate-pulse"
                   disabled={applicationMutation.isPending}
                   data-testid="button-submit"
                 >
                   <Send className="mr-2" size={20} />
-                  {applicationMutation.isPending ? "Submitting..." : "Submit Application"}
+                  {applicationMutation.isPending ? "✈️ Submitting Your Application..." : "🚛 Submit Application - Join Highway Kings!"}
                 </Button>
               </form>
             </CardContent>
